@@ -1,0 +1,29 @@
+{
+  "candidate_summary": "The candidate is pursuing MCA and has a basic technical foundation. The profile shows interest in AI and software development but requires stronger programming and database skills.",
+  "strengths": [
+    "Currently pursuing MCA",
+    "Has project experience",
+    "Demonstrates interest in AI"
+  ],
+  "weaknesses": [
+    "Limited programming experience",
+    "No internship experience"
+  ],
+  "missing_skills": [
+    "Python",
+    "SQL",
+    "Git",
+    "Data Structures and Algorithms"
+  ],
+  "ats_improvements": [
+    "Add a dedicated technical skills section",
+    "Use ATS-friendly keywords",
+    "Include measurable project outcomes"
+  ],
+  "recommended_actions": [
+    "Learn Python fundamentals",
+    "Build two additional AI projects",
+    "Create a GitHub portfolio"
+  ],
+  "overall_score": "6/10"
+}

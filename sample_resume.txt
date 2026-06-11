@@ -1,0 +1,13 @@
+Name: Rahul Sharma
+
+Education:
+B.Sc Mathematics
+MCA Pursuing
+
+Skills:
+C Basics
+HTML
+CSS
+
+Projects:
+AI Notes Generator
