@@ -76,4 +76,4 @@ The purpose of this project is to demonstrate how Prompt Engineering and Generat
 
 ## Author
 
-Your Name
+Vaibhav Jaiswal
